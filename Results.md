@@ -33,3 +33,8 @@
 
   
   
+![Crude oil](https://github.com/ari99/montec/blob/master/output/crudeOilReturn.png)  
+  
+![S&P 500](https://github.com/ari99/montec/blob/master/output/sp500Return.png)  
+  
+![Trials](https://github.com/ari99/montec/blob/master/output/trialsReturn.png)  
