@@ -1,0 +1,1 @@
+[Javadocs](https://ari99.github.io/montec/)
