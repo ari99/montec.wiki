@@ -12,5 +12,5 @@ Important terms used throughout this project:
   
 **instrument**: A stock or other tradable asset.  
   
-**history**: Pricing data for an instrument. The prices of the instrument of different days.   
+**history**: Pricing data for an instrument. The prices of the instrument on different days in the past.   
 
